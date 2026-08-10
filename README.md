@@ -1,5 +1,11 @@
 # nix-trust
 
+> [!IMPORTANT]
+> This repository is retired and preserved for existing pinned revisions.
+> The maintained trust module now lives in
+> [`mjvmroz/mroz-nix`](https://github.com/mjvmroz/mroz-nix) as
+> `nixosModules.trust`.
+
 A deliberately small NixOS module that grants Michael Mroz administrator
 access through a public SSH key. It is intended as the first audited conduit
 onto hardware that is already physically trusted.
